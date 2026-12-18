@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/susmitha1802/DSA-Journey/tree/master/0001-two-sum) |
+| [0566-reshape-the-matrix](https://github.com/susmitha1802/DSA-Journey/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/susmitha1802/DSA-Journey/tree/master/0867-transpose-matrix) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/susmitha1802/DSA-Journey/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/susmitha1802/DSA-Journey/tree/master/1480-running-sum-of-1d-array) |
@@ -21,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0566-reshape-the-matrix](https://github.com/susmitha1802/DSA-Journey/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/susmitha1802/DSA-Journey/tree/master/0867-transpose-matrix) |
 | [1672-richest-customer-wealth](https://github.com/susmitha1802/DSA-Journey/tree/master/1672-richest-customer-wealth) |
 ## Math
@@ -42,5 +44,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0566-reshape-the-matrix](https://github.com/susmitha1802/DSA-Journey/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/susmitha1802/DSA-Journey/tree/master/0867-transpose-matrix) |
 <!---LeetCode Topics End-->
