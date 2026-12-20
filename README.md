@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/susmitha1802/DSA-Journey/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/susmitha1802/DSA-Journey/tree/master/1672-richest-customer-wealth) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/susmitha1802/DSA-Journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/susmitha1802/DSA-Journey/tree/master/2104-sum-of-subarray-ranges) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/susmitha1802/DSA-Journey/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Hash Table
 |  |
@@ -55,4 +56,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/susmitha1802/DSA-Journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+## Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/susmitha1802/DSA-Journey/tree/master/2104-sum-of-subarray-ranges) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/susmitha1802/DSA-Journey/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
