@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/susmitha1802/DSA-Journey/tree/master/0001-two-sum) |
 | [0048-rotate-image](https://github.com/susmitha1802/DSA-Journey/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/susmitha1802/DSA-Journey/tree/master/0054-spiral-matrix) |
+| [0088-merge-sorted-array](https://github.com/susmitha1802/DSA-Journey/tree/master/0088-merge-sorted-array) |
 | [0566-reshape-the-matrix](https://github.com/susmitha1802/DSA-Journey/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/susmitha1802/DSA-Journey/tree/master/0867-transpose-matrix) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/susmitha1802/DSA-Journey/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/susmitha1802/DSA-Journey/tree/master/0088-merge-sorted-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/susmitha1802/DSA-Journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/susmitha1802/DSA-Journey/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Binary Search
@@ -48,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/susmitha1802/DSA-Journey/tree/master/0088-merge-sorted-array) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/susmitha1802/DSA-Journey/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Simulation
 |  |
