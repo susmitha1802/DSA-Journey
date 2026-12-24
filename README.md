@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/susmitha1802/DSA-Journey/tree/master/0048-rotate-image) |
+| [0319-bulb-switcher](https://github.com/susmitha1802/DSA-Journey/tree/master/0319-bulb-switcher) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/susmitha1802/DSA-Journey/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Two Pointers
 |  |
@@ -70,4 +71,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/susmitha1802/DSA-Journey/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/susmitha1802/DSA-Journey/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
