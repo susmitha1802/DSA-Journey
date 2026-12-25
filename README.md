@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/susmitha1802/DSA-Journey/tree/master/0048-rotate-image) |
 | [0319-bulb-switcher](https://github.com/susmitha1802/DSA-Journey/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/susmitha1802/DSA-Journey/tree/master/0672-bulb-switcher-ii) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/susmitha1802/DSA-Journey/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Two Pointers
 |  |
@@ -75,4 +76,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/susmitha1802/DSA-Journey/tree/master/0319-bulb-switcher) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/susmitha1802/DSA-Journey/tree/master/0672-bulb-switcher-ii) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/susmitha1802/DSA-Journey/tree/master/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/susmitha1802/DSA-Journey/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
