@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0319-bulb-switcher](https://github.com/susmitha1802/DSA-Journey/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/susmitha1802/DSA-Journey/tree/master/0672-bulb-switcher-ii) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/susmitha1802/DSA-Journey/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [3894-traffic-signal-color](https://github.com/susmitha1802/DSA-Journey/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
@@ -60,10 +61,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/susmitha1802/DSA-Journey/tree/master/0054-spiral-matrix) |
 | [0566-reshape-the-matrix](https://github.com/susmitha1802/DSA-Journey/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/susmitha1802/DSA-Journey/tree/master/0867-transpose-matrix) |
+| [3894-traffic-signal-color](https://github.com/susmitha1802/DSA-Journey/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/susmitha1802/DSA-Journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [3894-traffic-signal-color](https://github.com/susmitha1802/DSA-Journey/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
